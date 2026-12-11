@@ -1,0 +1,15 @@
+{
+  "version": "2.6",
+  "date": "2026-11-26",
+  "sources": [
+    {
+      "file": "screen_notch_live_regression.png",
+      "sha256": "28ed91b104553268c77336c49eccd2f5d86f6bbd096d4da187fca6960c05414c"
+    },
+    {
+      "file": "begin_dark_live_regression.png",
+      "sha256": "3000e0974c92beb4c93497f8eea735bb258250621d43234cb8bb80eb3799761f"
+    }
+  ],
+  "note": "User supplied screenshot inputs with visible old overlay graphics. Expected physical white screen and notch; expected page Begin."
+}

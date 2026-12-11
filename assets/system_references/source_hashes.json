@@ -1,0 +1,107 @@
+{
+  "begin": {
+    "source": "1_Start.png",
+    "sha256": "85cf54b72eff7028b44f5367df774f891153f0b68eda2ce8116af1098de8f06b",
+    "reference": "begin_screen.png"
+  },
+  "proximity": {
+    "source": "2_Proximity.png",
+    "sha256": "f92fd3b5619a6d040a685f55c55b58b2f7300fb78ecf0abce0dea264d1a449b4",
+    "reference": "proximity_screen.png"
+  },
+  "black": {
+    "source": "3_Proximity sonrasi siyah ekran.png",
+    "sha256": "1d5e203670238cdb4b33bc12806668791d8976ed93bc83f70b283948cc64fa5e",
+    "reference": "black_screen.png"
+  },
+  "white": {
+    "source": "4_Proximity sonrasi beyaz ekran.png",
+    "sha256": "df555063dc82e14b659bc1635d10ec67e5e885c42c9a6b293502ec1b79e6c4cf",
+    "reference": "white_screen.png"
+  },
+  "lcd": {
+    "source": "5_LCD_Sonuc.png",
+    "sha256": "c5edbb681ffe733621092a9f65b39e2559218a3ed3616ec790f7e360bdf1b119",
+    "reference": "lcd_screen.png"
+  },
+  "glass": {
+    "source": "6_LCD_Sonuc_Siyah.png",
+    "sha256": "b5cb8efc59e783cea6d832a4ed4ea3e390b62aa59ab9b4c081d5da12608adbc6",
+    "reference": "glass_screen.png"
+  },
+  "brightness": {
+    "source": "7_Brightness.png",
+    "sha256": "479b55abdda9dd5087d3d030104440f5fea4b63ca73f6958d4458b2901c00879",
+    "reference": "brightness_screen.png"
+  },
+  "buttons_power": {
+    "source": "8_Butonlar_1.png",
+    "sha256": "f74362497c08dbdf73baa75de4bbfda643063581e34da6392c6e1059274eb67f",
+    "reference": "buttons_power_screen.png"
+  },
+  "buttons_volume": {
+    "source": "9_Butonlar_2.png",
+    "sha256": "84046aead9a725edc8dfc21aec7f6726bbceb64f9ee7a30e7c4fbd54dfd96ea1",
+    "reference": "buttons_volume_screen.png"
+  },
+  "buttons_back": {
+    "source": "10_Butonlar_3.png",
+    "sha256": "5101f5c9c5b6aae47e9238072341a7d527924836f5d4284acd8af16b67ef6dbf",
+    "reference": "buttons_back_screen.png"
+  },
+  "buttons_forward": {
+    "source": "11_Butonlar_4.png",
+    "sha256": "18daedba769f68753b4b48ab4c0edc3a91c4d30b90ce40fadefb7e04d77e3f6f",
+    "reference": "buttons_forward_screen.png"
+  },
+  "vibration": {
+    "source": "12_Titresim.png",
+    "sha256": "7922dd291cec20d5948221bd8535bfce57ff9ab224a761b2d2f4691c37f127c1",
+    "reference": "vibration_screen.png"
+  },
+  "camera_rear": {
+    "source": "13_Kamera_Test_1.png",
+    "sha256": "456da71c7b71743d0dad23aef613bb47399d708df61f6a2b7d668f60aa0e5dd8",
+    "reference": "camera_rear_screen.png"
+  },
+  "camera_front": {
+    "source": "14_Kamera_Test_2.png",
+    "sha256": "4086c88e36ab41c562a048655ececf15cd479b7c4475f17fe18c51be33f64ff0",
+    "reference": "camera_front_screen.png"
+  },
+  "camera_front_busy": {
+    "source": "15_Kamera_Test_3.png",
+    "sha256": "0bc6c6b39a80b937f4c2540a0e89f5461b0ddd0f14e2cc22c00f7f8a9b5fd785",
+    "reference": "camera_front_busy_screen.png"
+  },
+  "camera_quality": {
+    "source": "16_Kamera_Test_4png.png",
+    "sha256": "00db7ab83d7e9ea305594b6867db39b86895d5bccf41faa8de5baf553ae1c7a2",
+    "reference": "camera_quality_screen.png"
+  },
+  "flash": {
+    "source": "17_Flas_Test.png",
+    "sha256": "c63f7da5d520c6b1bd6766d905f5103dc8ddd0256f01b78fa6af07e577386deb",
+    "reference": "flash_screen.png"
+  },
+  "touch": {
+    "source": "18_Dokunmatik_Test.png",
+    "sha256": "d4e502fcbd9eb1af2906be2b23d18027a6183ce5c081e2b6d95bee7ae5a442a2",
+    "reference": "touch_screen.png"
+  },
+  "audio_earpiece": {
+    "source": "19_Ses_Test_1.png",
+    "sha256": "c50d1941f022bd8bc3034c36aa26e959c77b3519e8ce064def5936e50ea07687",
+    "reference": "audio_earpiece_screen.png"
+  },
+  "audio_wait": {
+    "source": "20_Ses_Test_2.png",
+    "sha256": "9f484018d0a5a629ebce5fe083e13cadef2411a19a93c17af8e0f6f48528798f",
+    "reference": "audio_wait_screen.png"
+  },
+  "audio_ready": {
+    "source": "21_Ses_Test_3.png",
+    "sha256": "3b68a44a142ce4998dc32ecac135d569684c9a2866b9ceedda38bb150a1d3551",
+    "reference": "audio_ready_screen.png"
+  }
+}

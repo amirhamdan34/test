@@ -1,0 +1,29 @@
+{
+  "source_files": {
+    "Glass.paint": {
+      "sha256": "fa760c70476828b5e4edd5d7c5ef280142aba5ab0e379be100d1d6a5b8f27807",
+      "converted": "Glass.png"
+    },
+    "LCD_Test.paint": {
+      "sha256": "b764c337fdad1e2c66523dc95c4b7bcb277f1e7f5516c730497e4ad5a15c273a",
+      "converted": "LCD_Test.png"
+    },
+    "Proxsimity.paint": {
+      "sha256": "dd2d14fb6487fc9730ad5752fa4fba573fb98d6712bb563ea31da60ebbffc70b",
+      "converted": "Proxsimity.png"
+    },
+    "Test_Baslangic.paint": {
+      "sha256": "77a3f39727a3152585fd6c7a9958c7c12bba799eafcfaa9f5242df2b19830b1b",
+      "converted": "Test_Baslangic.png"
+    },
+    "WhatsApp Image 2026-11-23 at 11.25.17 (7).jpeg": {
+      "sha256": "cf310423a5a57748d68825b27ac55b57c5d47f3fa170c824a2ac6576a0137646",
+      "copied": "black.jpeg"
+    },
+    "WhatsApp Image 2026-11-23 at 11.25.17 (8).jpeg": {
+      "sha256": "2f03e025934c6db19486239db5c7a072ab501c4dadc16cf0d2c5b74f290e2d31",
+      "copied": "white.jpeg"
+    }
+  },
+  "note": "Paint unci/defl BGRA raster PNGye aktarildi. Kirmizi isaretler calisma aninda OpenCV inpaint ile tanimadan cikarilir."
+}

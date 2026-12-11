@@ -1,0 +1,60 @@
+[
+  {
+    "source": "codex-clipboard-365cba98-b304-4dc3-898d-b7cc47dba63d.png",
+    "source_sha256": "b5b7a3c6b283fc9c6b914ff82c623dc1262733080e4c519f37be6475eabfd0e9",
+    "crop": "camera_quality_live_regression.png",
+    "corners": [
+      [
+        865,
+        336
+      ],
+      [
+        870,
+        520
+      ],
+      [
+        486,
+        526
+      ],
+      [
+        487,
+        340
+      ]
+    ],
+    "expected_active": [
+      false,
+      true,
+      true
+    ],
+    "note": "User application screenshot with overlay graphics, not raw camera capture"
+  },
+  {
+    "source": "codex-clipboard-dc0ca48f-6c32-4ec0-94ee-cc2c86ab0ae2.png",
+    "source_sha256": "c2b0ff4fde27267f672921acc58579bc6f9ca60409d0377f094853f9d2034c5e",
+    "crop": "camera_quality_bright_regression.png",
+    "corners": [
+      [
+        999,
+        146
+      ],
+      [
+        1001,
+        525
+      ],
+      [
+        155,
+        550
+      ],
+      [
+        159,
+        149
+      ]
+    ],
+    "expected_active": [
+      false,
+      true,
+      true
+    ],
+    "note": "User application screenshot with overlay graphics, not raw camera capture"
+  }
+]

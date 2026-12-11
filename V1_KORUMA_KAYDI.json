@@ -1,0 +1,18 @@
+{
+  ".gitignore": "60895ddfddf41683ebfaf1911226ec94948e296136a0775156f144dc98983f09",
+  "Baslat.cmd": "513832e1e48d7bcbfed7cd25087affb5fdfc98b0e85a035513b1f74cad6e4688",
+  "Demo.cmd": "04ddd9b337f861c96972d9ce572ac7f9aab0789994783908ad7e678f2b61d8ed",
+  "Kurulum.ps1": "b26aada22a707735761ea2fb18236ca742f054eda258aeea07335fe7c455f8f7",
+  "PROTOKOL.md": "636866a1ba2911dbe9d2d0496896759936257193f2f2d4a79bf9671c192a8e0e",
+  "README.md": "ff40e3086d4bfd23ee056b852863a18a2b9b98da182a86f38b340b611801bdd8",
+  "requirements.txt": "0b81718d1cbe8a7696e45a9388c9205272b5e345cd79d0cf1ccfb7a9fd1925e9",
+  "TEST_RAPORU.md": "a0690225df764ebc37eb82a668f428b47e787a54604278ff2045736393bc0a60",
+  "firmware\\controller.py": "1000cdf4c98510a1051fef6dc8860a9cc6b47e30645f1f3ef322ee0cf8e3e989",
+  "firmware\\main.py": "aea2fcafd82639594fcdb8ab37fc89b364e645503a334cedf9d886ce49a6b1fa",
+  "pc\\app.py": "99656a1c1d3095dba33abd8c34350ccff7c0706d16e4e3495053e2be693ed8d8",
+  "pc\\link.py": "afb87fe601c177e5af7322b62e4edb762f9e3862088da340824d8fde739da188",
+  "tests\\test_controller.py": "29e4493348efb63e9769fed495f3e7b4486ab9329006c532694bb14042a7e563",
+  "tests\\test_gui.py": "1b2db4d19cca81ed22e95be84a42db38224f16b5e58819f3e578199fae226c38",
+  "tests\\test_link.py": "534323c2231ba242fbc08fd7b783afce7feb85a4683092e8bba4aba2896e096f",
+  "tests\\test_pio.py": "fed2ea394075082ca24f52bdcff77ea7553ff14c4fcc9ebe643dc0824d733f9c"
+}

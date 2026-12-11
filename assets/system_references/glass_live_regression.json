@@ -1,0 +1,29 @@
+{
+  "version": "2.4.2",
+  "source": "codex-clipboard-310a28d4-cc8e-4d65-b387-25995a248891.png",
+  "source_sha256": "1da8661829ef67e675026d2ba47dfa7f555ae81e70be09eb2650f24765ea574c",
+  "source_size": [
+    1902,
+    731
+  ],
+  "corners": [
+    [
+      852,
+      336
+    ],
+    [
+      855,
+      523
+    ],
+    [
+      473,
+      527
+    ],
+    [
+      474,
+      340
+    ]
+  ],
+  "expected_stage": "glass",
+  "note": "User-provided application screenshot crop, including UI overlays; not a raw camera capture."
+}
